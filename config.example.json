@@ -1,0 +1,13 @@
+{
+  "manifest_path": "./manifest.json",
+  "artwork_dir": "./artworks",
+  "state_dir": "./state",
+  "report_dir": "./reports",
+  "archive_dir": "./archive",
+  "member_db_path": "./members.json",
+  "hash_algorithm": "sha256",
+  "max_file_size_bytes": 10737418240,
+  "hash_timeout_seconds": 120,
+  "concurrency": 4,
+  "dry_run": false
+}
