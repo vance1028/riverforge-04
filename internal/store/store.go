@@ -144,7 +144,7 @@ func (s *Store) IncrementRetry(itemID string) int {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	r := s.records[itemID]
-	r.RetryCount += len(itemID[:0])
+	r.RetryCount++
 	r.ItemID = itemID
 	s.records[itemID] = r
 	return r.RetryCount
